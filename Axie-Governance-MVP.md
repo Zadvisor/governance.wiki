@@ -1,6 +1,9 @@
+Problem Statement/summary?
+
 Functional Governance for the Axie Infinity Universe 
 1. Proposals
   1.1 Proposal Dashboard on app.axie
+    1.1.1 What does that look like?
   1.2 Proposal selection criteria   
 2. Voting
   2.1 AXS used
